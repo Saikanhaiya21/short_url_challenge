@@ -1,4 +1,7 @@
-Rails.application.routes.draw do
+Rails.application.routes.draw do\
+  root 'urls#index'
+  resources :urls, only: [:create]
+  get '/:short_code', to: 'urls#show', as: :short_url
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.

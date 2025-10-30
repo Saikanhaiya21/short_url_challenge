@@ -1,0 +1,12 @@
+<h1>Urls</h1>
+<%= form_with(model: @url, url: urls_path, local: true) do |form| %>
+  <% if @url.errors.any? %>
+  <% end %>
+  <div>
+    <%= form.label :original_url %>
+    <%= form.text_field :original_url %>
+  </div>
+  <div>
+    <%= form.submit "Save" %>
+  </div>
+<% end %>
